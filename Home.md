@@ -5,4 +5,8 @@ https://arxiv.org/abs/1704.04861
 
 https://www.mdpi.com/1424-8220/21/1/113
 
+Python Framework for Xilinx's FPGA:
+
+https://github.com/xilinx/pynq
+
 
