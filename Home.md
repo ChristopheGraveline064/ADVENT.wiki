@@ -1,3 +1,9 @@
+ ### Algorithm
+Fast R-CNN:
+https://openaccess.thecvf.com/content_iccv_2015/html/Girshick_Fast_R-CNN_ICCV_2015_paper.html
+
+Faster R-CNN:
+https://arxiv.org/abs/1506.01497
  ### MobileNetV2 
 MobileNetV2 is a compact CNN architecture best for embedded application.
 
