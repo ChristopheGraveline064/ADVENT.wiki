@@ -16,4 +16,7 @@ Python Framework for Xilinx's FPGA:
 
 https://github.com/xilinx/pynq
 
+ ## TVM Compiler
+https://dl.acm.org/doi/10.5555/3291168.3291211
+
 
