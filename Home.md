@@ -4,8 +4,12 @@ https://openaccess.thecvf.com/content_iccv_2015/html/Girshick_Fast_R-CNN_ICCV_20
 
 Faster R-CNN:
 https://arxiv.org/abs/1506.01497
- ### MobileNetV2 
-MobileNetV2 is a compact CNN architecture best for embedded application.
+ ### MobileNet 
+MobileNet is a compact CNN architecture best for embedded application.
+
+ ### MobileNetV2
+https://arxiv.org/abs/1801.04381
+https://github.com/tensorflow/models/tree/master/research/slim/nets/mobilenet
 
 https://arxiv.org/abs/1704.04861
 
