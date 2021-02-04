@@ -1,3 +1,6 @@
+### Raspberry Pi 3
+OS: Raspberry Pi OS (32-Bit)
+
 ### Jetson:
 https://www.nvidia.com/en-us/autonomous-machines/jetson-store/
 
