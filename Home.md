@@ -10,7 +10,7 @@ https://arxiv.org/abs/1704.04861
 
 https://www.mdpi.com/1424-8220/21/1/113
 
- ## MobileNetV2
+ #### MobileNetV2
 https://arxiv.org/abs/1801.04381
 https://github.com/tensorflow/models/tree/master/research/slim/nets/mobilenet
 
