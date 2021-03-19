@@ -16,6 +16,11 @@ EMC Max Freq : 1600000000
 CPU Online Cores : 2
 CPU Min Freq : 102000000
 CPU Max Freq : 918000000
+
+
+#Emulation
+https://pypi.org/project/jetson-emulator/
+
 GPU Min Freq : 76800000
 GPU Max Freq : 640000000
 EMC Max Freq : 1600000000
