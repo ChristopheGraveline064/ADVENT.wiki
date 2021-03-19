@@ -32,3 +32,5 @@ https://www.nvidia.com/JetsonNano2GB
 http://www.pynq.io/board.html
 
 https://www.pantechsolutions.net/pynq-z2
+
+https://www.hackster.io/news/benchmarking-tensorflow-lite-on-the-new-raspberry-pi-4-model-b-3fd859d05b98
